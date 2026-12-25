@@ -1,6 +1,6 @@
 # Tdata-Seeds-Gift-Checker
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/Tdata-Seeds-Gift-Checker)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://dasolseh.com/Tdata-Seeds-Gift-Checker)
 > #### Archive Раsswоrd: `2026`
 
 
